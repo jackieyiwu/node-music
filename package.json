@@ -7,17 +7,31 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "ws": "^8.21.2",
-    "axios": "^1.19.0",
     "@grpc/grpc-js": "^1.14.4",
     "@grpc/proto-loader": "^0.8.1",
-    "systeminformation": "^5.33.1"
-    
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "axios": "^1.19.0",
+    "effect": "4.1.4",
+    "pg": "^8.22.0",
+    "systeminformation": "^5.33.1",
+    "ws": "^8.21.2"
   },
   "optionalDependencies": {
     "node-pty": "^1.1.0"
   },
   "engines": {
     "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "prisma": "8.0.0-rc.35"
+  },
+  "overrides": {
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4",
+    "effect": "4.1.4"
   }
 }
